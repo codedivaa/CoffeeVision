@@ -1,0 +1,13 @@
+COFFEEVISION SALES REPORT
+========================================
+
+Total Revenue: $698,812.33
+Total Transactions: 149,116
+Total Coffee Sold: 214,470
+Average Order Value: $4.69
+
+Top Store:
+Hell's Kitchen
+
+Top Product:
+Sustainably Grown Organic Lg
