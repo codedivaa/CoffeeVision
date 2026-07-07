@@ -19,7 +19,7 @@
 
 # 🌟 Overview
 
-**CoffeeVision** is a Python-powered business analytics project that explores **149,000+ coffee shop transactions** to uncover sales patterns, customer purchasing behavior, product performance, and store revenue.
+**CoffeeVision** is a Python-powered business/data analytics project that explores **149,000+ coffee shop transactions** to uncover sales patterns, customer purchasing behavior, product performance, and store revenue.
 
 Using **Pandas** for data analysis and **Matplotlib** for visualization, the project transforms raw transactional data into meaningful business insights through interactive analysis, automated reporting, and professional visualizations.
 
